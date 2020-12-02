@@ -2,7 +2,7 @@
 * *  Team Members 
 * * Project scope and purpose
 
-* Analysis
+* [Analysis](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Analysis)
 * * Major requirements and use cases 
 * * Target students
 
