@@ -11,10 +11,10 @@
 * * Conformance to SOLID
 * * Class Diagram
 
-* Implementation
+* [Implementation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Implementation)
 * * How to run
 * * Setup requirements
 
-* Testing and Evaluation
+* [Testing and Evaluation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Testing-and-Evaluation)
 * * Test Cases and Suites
 * * Demo video link
