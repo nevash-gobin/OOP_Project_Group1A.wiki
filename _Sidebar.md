@@ -1,4 +1,4 @@
-* Introduction
+* [Introduction] (https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Introduction)
 * *  Team Members 
 * * Project scope and purpose
 
@@ -6,7 +6,7 @@
 * * Major requirements and use cases 
 * * Target students
 
-* Design
+* [Design] (https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Design)
 * *  Design patterns used
 * * Conformance to SOLID
 * * Class Diagram
