@@ -1,7 +1,7 @@
 Introduction
 
 Team Members: 
-Neil Bhagwandeen - 816008609
+Neil Bhagwandeen - 816008609 \n
 Nevash Gobin - 816008384
 Adesh Maraj - 816011251
 
