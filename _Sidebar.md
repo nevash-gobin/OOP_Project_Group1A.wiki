@@ -16,5 +16,7 @@
 * * Setup requirements
 
 * [Testing and Evaluation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Testing-and-Evaluation)
+
+*[Degree API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Degree-API-Documentation)
 * * Test Cases and Suites
 * * Demo video link
