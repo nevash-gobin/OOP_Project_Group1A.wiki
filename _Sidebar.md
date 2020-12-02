@@ -1,6 +1,6 @@
 * [Introduction](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Introduction)
 * *  Team Members 
-* * Project scope and purpose
+ * Project scope and purpose
 
 * [Analysis](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Analysis)
 * * Major requirements and use cases 
