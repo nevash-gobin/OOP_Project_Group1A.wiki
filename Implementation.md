@@ -1,6 +1,5 @@
 ### Implementation 
 
-***
 
 **How to run:**
 
@@ -26,3 +25,5 @@ DirectX 9 or later with WDDM 1.0 driver
 
 Display:
 800x600
+
+***
