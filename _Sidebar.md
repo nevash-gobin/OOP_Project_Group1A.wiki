@@ -43,5 +43,7 @@
 * * [MathObserver API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/MathObserver-API-Documentation)
 * * [Observer API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Observer-API-Documentation)
 * * [AdvisorApp API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/AdvisorApp-API-Documentation)
+* * [SelectionScreen API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/SelectionScreen-API-Documentation)
+* * [Subject API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Subject-API-Documentation)
 
 ***
