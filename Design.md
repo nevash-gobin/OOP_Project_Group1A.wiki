@@ -10,4 +10,8 @@ The Observer Design pattern was used because we only want the observer to be not
 ***
 
 **Class Diagram:**
+
 ![AdvisingAppClassDiagram](https://github.com/nevash-gobin/OOP_Project_Group1A/blob/main/AdvisingApp%20Class%20Diagram.PNG)
+
+
+***
