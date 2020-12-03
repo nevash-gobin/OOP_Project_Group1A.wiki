@@ -1,8 +1,14 @@
-How to run:
+### Implementation 
 
-Setup requirements:
+**How to run:**
 
-Minimum Hardware Requirements:
+***
+
+**Setup requirements:**
+
+***
+
+**Minimum Hardware Requirements:**
 
 Processor:
 1 gigahertz (GHz) or faster processor or System on a Chip (SoC)
