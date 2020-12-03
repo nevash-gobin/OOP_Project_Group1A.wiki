@@ -36,6 +36,6 @@
 * * [Degree API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Degree-API-Documentation)
 * * [DCIT API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/DCIT-API-Documentation)
 * *  [Course API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Course-API-Documentation)
-* * [DegreeObserver API Documentation]()
+* * [DegreeObserver API Documentation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/DegreeObserver-API-Documentation)
 
 ***
