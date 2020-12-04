@@ -2,12 +2,10 @@
 
 
 **How to run:**
-
+Go to the github link and open the **"RUN_APP"** folder then open the **AdvisorApp.jar** file.
 ***
 
 **Setup requirements:**
-
-***
 
 **Minimum Hardware Requirements:**
 
