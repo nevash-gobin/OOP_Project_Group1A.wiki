@@ -27,7 +27,14 @@
 ***
 
 * [Testing and Evaluation](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/Testing-and-Evaluation)
-* * Test Cases and Suites
+* * Test Cases and Suites:
+* * * [CourseTest.java](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/CourseTest.java)
+* * * [DCITTEST.java](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/DCITTest.java)
+* * * [DegreeObserverTest.java](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/DegreeObserverTest.java)
+* * * [DegreeTest.java](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/DegreeTest.java)
+* * * [EnglishObserverTest.java](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/EnglishObseverTest.java)
+* * * [MathObserverTest.java](https://github.com/nevash-gobin/OOP_Project_Group1A/wiki/MathObserverTest.java)
+
 * * Demo video link
 
 ***
