@@ -2,7 +2,7 @@
 
 
 **How to run:**
-Go to the github link then download and open the **AdvisorApp.jar** file.
+Go to the github link then download and open the **AdvisorApp.zip** file, extract the contents from the zip and run the AdvisorApp.jar. Note ensure that Courses.txt and Degrees.txt are in the same location with AdvisorApp.jar else no Advise will be generated.
 ***
 
 **Setup requirements:**
