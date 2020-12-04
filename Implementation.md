@@ -2,7 +2,7 @@
 
 
 **How to run:**
-Go to the github link and open the **"RUN_APP"** folder then open the **AdvisorApp.jar** file.
+Go to the github link then download and open the **AdvisorApp.jar** file.
 ***
 
 **Setup requirements:**
