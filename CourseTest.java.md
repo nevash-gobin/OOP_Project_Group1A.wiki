@@ -16,25 +16,11 @@ import org.junit.*;
  */
 public class CourseTest {
     
-
-/** 
- *
- * It is a constructor. 
- *
- */
-    public CourseTest() { 
-
+    public CourseTest() {
     }
 
     @Test
-
-/** 
- *
- * Test get course details
- *
- */
-    public void testGetCourseDetails() { 
-
+    public void testGetCourseDetails() {
         Course testCourse = new Course("COMP1600","Introduction to Computing Concepts",1,3,"","Introduction to Computing Concepts","Core");
         String actual = testCourse.getCourseDetails();
         String expected = "Course Code: COMP1600\nCourse Title: Introduction to Computing Concepts\n"
